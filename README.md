@@ -19,7 +19,10 @@ An 8-bit Arithmetic Logic Unit (ALU) implemented in Verilog, verified with a sel
 iverilog -o alu_sim alu.v tb_alu.v
 vvp alu_sim
 gtkwave alu.vcd
+```
 
+## Waveform
 ![Waveform](wave.png)
 
+## Simulation Log
 ![Simulation Log](sim_log.png)
